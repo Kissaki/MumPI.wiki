@@ -1,0 +1,1 @@
+If you get an __Ice_UnknownLocalException__ __“Ice::UnmarshalOutOfBoundsException”__ you are using a slice definition file (_ice.slice_ path) other than your Murmur process uses. Make sure for Murmur 1.2.2 you’re also using the _.ice_ file for Murmur 1.2.2.
