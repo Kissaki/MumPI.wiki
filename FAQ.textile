@@ -1,1 +1,6 @@
+!__Ice_UnknownLocalException
 If you get an __Ice_UnknownLocalException__ __“Ice::UnmarshalOutOfBoundsException”__ you are using a slice definition file (_ice.slice_ path) other than your Murmur process uses. Make sure for Murmur 1.2.2 you’re also using the _.ice_ file for Murmur 1.2.2.
+
+!Fatal error:  Uncaught exception 'InvalidArgumentException' with  message 'enumerator 5 is out of range for enum ::Murmur::UserInfo' in  …
+If you are using Snapshots, you may have to generate your own Murmur.php from the slice file (.ice).
+To do this, Ice provides the generator slice2php which you pass the Murmur.ice file. The generated Ice has to be included into MumPI; the easiest way is to just replace the existent classes/Murmur_1.2.2.php file.
