@@ -9,7 +9,7 @@ To do this, Ice provides the generator slice2php which you pass the __Murmur.ice
 
 .h2 How to generate a Murmur.php file from the Murmur.ice slice file
 
-@slice2php -I__<pathto>__/Ice-3.4.1/slice Murmur_1.2.2.ice@
+@slice2php -I<pathto>/Ice-3.4.1/slice Murmur_1.2.2.ice@
 
 Obviously, replace __<pathto>__.
 You can also try "Murmur_1.2.3_a8a212.php":http://github.com/Kissaki/MumPI/raw/HEAD/classes/Murmur_1.2.3_a8a212.php
