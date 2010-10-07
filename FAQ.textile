@@ -1,3 +1,9 @@
+h2. What is .7z and how do I unpack it?
+
+[[7z|http://en.wikipedia.org/wiki/7z]] is an [[LZMA|http://en.wikipedia.org/wiki/LZMA]] compression algorithm, with a better compression than zip, bzip, rar and the like.
+As it can not store unix permissions MumPI is first tar-ed and then 7z-zipped.
+To unpack, on linux your distribution probably already comes with _lzma_ which you can use; otherwise you can also install p7zip as the unix port of 7zip. On Windows install [[7-zip|http://www.7-zip.org/]].
+
 h2. __Ice_UnknownLocalException
 
 If you get an __Ice_UnknownLocalException__ __“Ice::UnmarshalOutOfBoundsException”__ you are using a slice definition file (_ice.slice_ path) other than your Murmur process uses. Make sure for Murmur 1.2.2 you’re also using the _.ice_ file for Murmur 1.2.2.
