@@ -13,11 +13,14 @@ h2. Fatal error:  Uncaught exception 'InvalidArgumentException' with  message 'e
 If you are using Snapshots, you may have to generate your own __Murmur.php__ from the slice file (__.ice__).
 To do this, Ice provides the generator slice2php which you pass the __Murmur.ice__ file. The generated Ice has to be included into MumPI; the easiest way is to just replace the existent __classes/Murmur_1.2.2.php__ file.
 
+You can also try "Murmur_1.2.3_snapshot.php":https://github.com/Kissaki/MumPI/blob/master/classes/Murmur_1.2.3_snapshot.php
+
+Current MumPI dev version also has a setting for it, so no evil hacking any more. Just change the setting to @Murmur_1.2.3_snapshot.php@ or place your self-generated file in the classes folder and set it’s name in your settings file.
+
 h2. How to generate a Murmur.php file from the Murmur.ice slice file
 
 @slice2php -I<pathto>/Ice-3.4.1/slice Murmur_1.2.2.ice@
 
 Obviously, replace @<pathto>@.
-You can also try "Murmur_1.2.3_snapshot.php":https://github.com/Kissaki/MumPI/blob/master/classes/Murmur_1.2.3_snapshot.php
 
 Then, the easiest way is to replace __<path/to/mumpi>/classes/Murmur_1.2.2.php__ with the new file. (Which is a bit hacky though.)
