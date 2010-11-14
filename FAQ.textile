@@ -18,6 +18,6 @@ h2. How to generate a Murmur.php file from the Murmur.ice slice file
 @slice2php -I<pathto>/Ice-3.4.1/slice Murmur_1.2.2.ice@
 
 Obviously, replace @<pathto>@.
-You can also try "Murmur_1.2.3_a8a212.php":http://github.com/Kissaki/MumPI/raw/HEAD/classes/Murmur_1.2.3_a8a212.php
+You can also try "Murmur_1.2.3_snapshot.php":https://github.com/Kissaki/MumPI/blob/master/classes/Murmur_1.2.3_snapshot.php
 
 Then, the easiest way is to replace __<path/to/mumpi>/classes/Murmur_1.2.2.php__ with the new file. (Which is a bit hacky though.)
