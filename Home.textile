@@ -4,3 +4,5 @@ You can Manage all your servers including registrations, online users, banlist.
 MumPI also provides a viewer and the Channel Viewer Protocol (for other viewers to use).
 
 Check the [[FAQ]] for … FAQs
+
+There’s also an [[Installation Guide|Installation]]
