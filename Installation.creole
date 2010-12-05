@@ -17,3 +17,5 @@ You should be redirected to the /install page and possible issues should be disp
 * Edit the /path/to/MumPI/settings.inc.php file to represent your needs.
 You may have to change the Ice address (where the ice instance of your Murmur server is accessible) or your //icesecret(read/write)// passwords.
 * You should now be able to access MumPI/user/, MumPI/admin/ and MumPI/viewer/
+
+Also make sure MumPI/data/ is not accessible from the web. A .htaccess file is provided, but your webserver needs to be configured to use it, if it is not.
