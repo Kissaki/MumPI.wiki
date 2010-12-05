@@ -6,3 +6,6 @@ MumPI also provides a viewer and the Channel Viewer Protocol (for other viewers 
 Check the [[FAQ]] for … FAQs
 
 There’s also an [[Installation Guide|Installation]]
+
+Need support?
+See [[Support]]
