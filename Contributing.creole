@@ -1,0 +1,11 @@
+= Translating
+Translatable files can be found in the //languages// folder of MumPI ([[repo-view|https://github.com/Kissaki/MumPI/tree/master/languages]]).
+At the moment changes in the English language files (keys) have to be manually adopted to the other languages. Thus, translation has to steps:
+* Check English file for changes
+* Update non-English language file
+
+= Reporting / Suggesting
+Use the [[issue tracker|https://github.com/Kissaki/MumPI/issues]] to report issues and suggest features.
+
+= Coding
+Check the [[issue tracker|https://github.com/Kissaki/MumPI/issues]] for TODO items or fork and implement your own. You may always submit patches and / or create merge requests of forked repositories.
