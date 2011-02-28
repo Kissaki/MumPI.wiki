@@ -24,3 +24,7 @@ h2. How to generate a Murmur.php file from the Murmur.ice slice file
 Obviously, replace @<pathto>@.
 
 Then, the easiest way is to replace __<path/to/mumpi>/classes/Murmur_1.2.2.php__ with the new file. (Which is a bit hacky though.)
+
+h2. I keep getting PHP Fatal error: require_once(): Failed opening required 'Ice.php' (include_path='.:…') in /var/www/MumPI/classes/ServerInterface.php on line 6
+
+You will need to add the Ice PHP files to your PHP include path. Get the files from [[http://zeroc.com/]], put them somewhere, and point to them via your PHP include_path ('.:/path/to/Ice/php:…').
