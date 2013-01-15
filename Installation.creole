@@ -1,7 +1,7 @@
 == Requirements
 * PHP with Ice extension (also see [[Mumble wiki /Ice|http://mumble.sourceforge.net/Ice]] for guides)
 ** for PHP >= 5.3 use an Ice-3.4 extension
-** for PHP < 5.3 use an Ice-3.3 extension and set the ice.slice setting in your php.ini (e.g. //ice.slice = /path/to/MumPI/libs/Murmur123_fixed.ice//)
+** for PHP < 5.3 use an Ice-3.3 extension and set the ice.slice setting in your php.ini (e.g. //ice.slice = /path/to/MumPI/libs/Murmur124_fixed.ice//)
 * Murmur (Mumble server) [[running with Ice|http://mumble.sourceforge.net/Ice#Getting_ready_to_use_Ice]]
 
 == Setup
