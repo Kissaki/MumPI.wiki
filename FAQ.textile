@@ -1,3 +1,7 @@
+h2. Is MumPI compatible with Ice (/IcePHP) 3.5 ?
+
+It has been reported that no, MumPI is not compatible with the recently released Ice 3.5 at this point.
+
 h2. What is .7z and how do I unpack it?
 
 [[7z|http://en.wikipedia.org/wiki/7z]] is an [[LZMA|http://en.wikipedia.org/wiki/LZMA]] compression algorithm, with a better compression than zip, bzip, rar and the like.
