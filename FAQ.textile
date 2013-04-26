@@ -1,6 +1,10 @@
 h2. Is MumPI compatible with Ice (/IcePHP) 3.5 ?
 
-It has been reported that no, MumPI is not compatible with the recently released Ice 3.5 at this point.
+Yes!
+
+In the `settings.inc.php` add the parameter `-e 1.0` to your target address. For example:
+
+> Meta -e 1.0:tcp -h 127.0.0.1 -p 6502
 
 h2. What is .7z and how do I unpack it?
 
