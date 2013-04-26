@@ -2,9 +2,9 @@ h2. Is MumPI compatible with Ice (/IcePHP) 3.5 ?
 
 Yes!
 
-In the `settings.inc.php` add the parameter `-e 1.0` to your target address. For example:
+In the <code>settings.inc.php</code> add the parameter <code>-e 1.0</code> to your target address. For example:
 
-    Meta -e 1.0:tcp -h 127.0.0.1 -p 6502
+<pre><code>Meta -e 1.0:tcp -h 127.0.0.1 -p 6502</code></pre>
 
 h2. What is .7z and how do I unpack it?
 
