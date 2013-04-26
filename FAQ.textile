@@ -4,7 +4,7 @@ Yes!
 
 In the `settings.inc.php` add the parameter `-e 1.0` to your target address. For example:
 
-> Meta -e 1.0:tcp -h 127.0.0.1 -p 6502
+    Meta -e 1.0:tcp -h 127.0.0.1 -p 6502
 
 h2. What is .7z and how do I unpack it?
 
