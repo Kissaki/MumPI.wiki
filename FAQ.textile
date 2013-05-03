@@ -6,6 +6,8 @@ In the <code>settings.inc.php</code> add the parameter <code>-e 1.0</code> to yo
 
 <pre><code>Meta -e 1.0:tcp -h 127.0.0.1 -p 6502</code></pre>
 
+It has also been reported that you will have to generate a new `Murmur.php` file via `slice2php`. See the later FAQ entry for how to do that.
+
 h2. What is .7z and how do I unpack it?
 
 [[7z|http://en.wikipedia.org/wiki/7z]] is an [[LZMA|http://en.wikipedia.org/wiki/LZMA]] compression algorithm, with a better compression than zip, bzip, rar and the like.
