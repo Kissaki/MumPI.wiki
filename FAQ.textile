@@ -2,11 +2,7 @@ h2. Is MumPI compatible with Ice (/IcePHP) 3.5 ?
 
 Yes!
 
-In the <code>settings.inc.php</code> add the parameter <code>-e 1.0</code> to your target address. For example:
-
-<pre><code>Meta -e 1.0:tcp -h 127.0.0.1 -p 6502</code></pre>
-
-It has also been reported that you will have to generate a new `Murmur.php` file via `slice2php`. See the later FAQ entry for how to do that.
+In the <code>settings.inc.php</code>, just use a Murmur.php file for Ice 3.5 - e.g. <code>Murmur_1.3.0-snap_ice35.php</code>.
 
 h2. What is .7z and how do I unpack it?
 
@@ -33,11 +29,17 @@ h2. How to generate a Murmur.php file from the Murmur.ice slice file
 
 Obviously, replace @<pathto>@.
 
-Then, the easiest way is to replace __<path/to/mumpi>/classes/Murmur_1.2.2.php__ with the new file. (Which is a bit hacky though.)
+On Ubuntu, the slice2php binary is in the <code>ice-translators</code> package. Thus, you can install it via <code>sudo apt-get install ice-translators</code>.
+
+Then, place your newly generated file in the __<path/to/mumpi>/classes/__ directory__ and specify it in the <code>settings.inc.php</code> as the <code>$iceGeneratedMurmurPHPFileName</code>.
 
 h2. I keep getting PHP Fatal error: require_once(): Failed opening required 'Ice.php' (include_path='.:…') in /var/www/MumPI/classes/ServerInterface.php on line 6
 
-You will need to add the Ice PHP files to your PHP include path. Get the files from [[http://zeroc.com/]], put them somewhere, and point to them via your PHP include_path ('.:/path/to/Ice/php:…').
+You will need to add the Ice PHP files to your PHP include path.
 
-Currently, the file you need to get is [[http://zeroc.com/download/Ice/3.4/Ice-3.4.1.tar.gz]]
-and the PHP files are in Ice-3.4.1.tar.gz/Ice-3.4.1.tar/Ice-3.4.1/php/lib
+To do this on Ubuntu 14.04 LTS, edit your php.ini and add the path <code>/usr/share/Ice-YOURVERSION/php</code> to the <code>include_path</code>.
+
+When not on Ubuntu: Get the files from [[http://zeroc.com/]], put them somewhere, and point to them via your PHP include_path ('.:/path/to/Ice/php:…').
+
+Currently, the file you need to get is [[http://zeroc.com/download/Ice/3.5/Ice-3.5.1.tar.gz]]
+and the PHP files are in Ice-3.5.1.tar.gz/Ice-3.5.1/php/lib
