@@ -1,18 +1,18 @@
-<ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
+<ul>
   <li>
-    <strong><a href="/Kissaki/MumPI/wiki/Contributing">Contributing</a></strong>
+    <strong><a href="/Kissaki/MumPI/wiki">Home</a></strong>
   </li>
   <li>
     <strong><a href="/Kissaki/MumPI/wiki/FAQ">FAQ</a></strong>
-  </li>
-  <li>
-    <strong><a href="/Kissaki/MumPI/wiki">Home</a></strong>
   </li>
   <li>
     <strong><a href="/Kissaki/MumPI/wiki/Installation">Installation</a></strong>
   </li>
   <li>
     <strong><a href="/Kissaki/MumPI/wiki/Support">Support</a></strong>
+  </li>
+  <li>
+    <strong><a href="/Kissaki/MumPI/wiki/Contributing">Contributing</a></strong>
   </li>
 </ul>
 <hr>
