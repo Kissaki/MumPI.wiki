@@ -16,6 +16,6 @@ On Windows [[7-zip|http://www.7-zip.org/]] is recommended, others like WinRAR ca
 You should be redirected to the /install page and possible issues should be displayed or the installation complete.
 * Edit the /path/to/MumPI/settings.inc.php file to represent your needs.
 You may have to change the Ice address (where the ice instance of your Murmur server is accessible) or your //icesecret(read/write)// passwords.
-* You should now be able to access MumPI/user/, MumPI/admin/ and MumPI/viewer/
+* You should now be able to access MumPI/user/, MumPI/admin/ and MumPI/viewer2/
 
 Also make sure MumPI/data/ is not accessible from the web. A .htaccess file is provided, but your webserver needs to be configured to use it, if it is not.
