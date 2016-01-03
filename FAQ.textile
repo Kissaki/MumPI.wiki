@@ -2,6 +2,10 @@ h2. Is MumPI compatible with Ice (/IcePHP) 3.5 ?
 
 Yes!
 
+h2. When opening MumPI I receive a 500 Server Error page
+
+Please check your webserver/PHP error log for the error type. The PHP Ice module may fail, or a required file may be missing (e.g. after changing the `$iceGeneratedMurmurPHPFileName` setting).
+
 In the <code>settings.inc.php</code>, just use a Murmur.php file for Ice 3.5 - e.g. <code>Murmur_1.3.0-snap_ice35.php</code>.
 
 h2. I keep getting PHP Fatal error: require_once(): Failed opening required 'Ice.php' (include_path='.:…') in /var/www/MumPI/classes/ServerInterface.php on line 6
