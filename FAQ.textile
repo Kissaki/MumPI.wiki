@@ -46,4 +46,4 @@ Obviously, replace @<pathto>@.
 
 On Ubuntu, the slice2php binary is in the <code>ice-translators</code> package. Thus, you can install it via <code>sudo apt-get install ice-translators</code>.
 
-Then, place your newly generated file in the __<path/to/mumpi>/classes/__ directory__ and specify it in the <code>settings.inc.php</code> as the <code>$iceGeneratedMurmurPHPFileName</code>.
+Then, place your newly generated file in the __<path/to/mumpi>/classes/__ directory and specify it in the <code>settings.inc.php</code> as the <code>$iceGeneratedMurmurPHPFileName</code>.
